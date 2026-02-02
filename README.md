@@ -1,2 +1,2 @@
 # CodeFidget-Mobile
- Android app for play with Javascript
+ Android app for playing with Javascript
